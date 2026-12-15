@@ -178,13 +178,18 @@ export default function ChatbotSlot() {
       setMessages((prev) => [...prev, botMsg]);
     } catch (err) {
       const message = err instanceof Error ? err.message : "Unable to reach server";
-      setBackendOnline(false);
+      const isNetworkError = message.toLowerCase().includes("failed to fetch");
+      if (isNetworkError) {
+        setBackendOnline(false);
+      }
       setMessages((prev) => [
         ...prev,
         {
           id: `err-${Date.now()}`,
           role: "bot",
-          text: `I couldn't connect to the RAG backend at ${API_BASE} (${message}). You can still explore all 9 educational pages on CyberSecure, or start the FastAPI server to ask live questions.`,
+          text: isNetworkError
+            ? "I couldn't reach the backend server right now. You can still explore all 9 educational pages on CyberSecure, or try again in a moment."
+            : "The AI service is experiencing a temporary spike in demand. Please click your question again in a few seconds.",
           modelUsed: "offline",
           sources: [],
         },

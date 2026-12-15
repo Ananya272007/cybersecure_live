@@ -1,5 +1,6 @@
 import os
 import re
+import time
 from typing import Tuple
 
 from dotenv import load_dotenv
@@ -45,20 +46,34 @@ def clean_model_output(text: str) -> str:
 
 
 def generate_response(system_prompt: str, user_prompt: str) -> Tuple[str, str]:
-    """Generate a grounded response using Google Gemini."""
+    """Generate a grounded response using Google Gemini with retry & model fallback on 503/429."""
     if not GEMINI_API_KEY or GEMINI_API_KEY == "your_gemini_api_key_here":
         raise RuntimeError("GEMINI_API_KEY is not configured.")
 
     client = genai.Client(api_key=GEMINI_API_KEY)
-    response = client.models.generate_content(
-        model=GEMINI_MODEL,
-        contents=user_prompt,
-        config=types.GenerateContentConfig(
-            system_instruction=system_prompt,
-            temperature=0.2,
-            max_output_tokens=150,
-        ),
-    )
-    if not response.text:
-        raise ValueError("Gemini returned an empty response.")
-    return clean_model_output(response.text), "Gemini Model"
+    models_to_try = [GEMINI_MODEL, "gemini-2.5-flash-lite", "gemini-2.0-flash"]
+    last_err: Exception = RuntimeError("Gemini request failed")
+
+    for model_name in dict.fromkeys(models_to_try):
+        for attempt in range(2):
+            try:
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=user_prompt,
+                    config=types.GenerateContentConfig(
+                        system_instruction=system_prompt,
+                        temperature=0.2,
+                        max_output_tokens=150,
+                    ),
+                )
+                if response.text:
+                    return clean_model_output(response.text), "Gemini Model"
+            except Exception as exc:
+                last_err = exc
+                err_str = str(exc)
+                if "503" in err_str or "429" in err_str or "UNAVAILABLE" in err_str:
+                    time.sleep(1.5 * (attempt + 1))
+                    continue
+                break
+
+    raise last_err
