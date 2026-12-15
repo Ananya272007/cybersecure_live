@@ -1,0 +1,37 @@
+INFORMATION TECHNOLOGY ACT, 2000 (AS AMENDED BY THE INFORMATION TECHNOLOGY (AMENDMENT) ACT, 2008)
+
+Section 43 — Penalty and compensation for damage to computer, computer system, etc.:
+If any person without permission of the owner or any other person who is in charge of a computer, computer system or computer network accesses, downloads, copies or extracts any data, introduces any computer contaminant or computer virus, damages or causes to be damaged any computer, computer system or computer network, disrupts or denies access, he shall be liable to pay damages by way of compensation to the person so affected.
+
+Section 66 — Computer related offences:
+If any person, dishonestly or fraudulently, does any act referred to in section 43 (including unauthorized access, copying files, ransomware, or introducing computer viruses/contaminants), he shall be punishable with imprisonment for a term which may extend to three years or with fine which may extend to five lakh rupees or with both.
+
+Section 66B — Punishment for dishonestly receiving stolen computer resource or communication device:
+Whoever dishonestly receives or retains any stolen computer resource or communication device (such as a stolen mobile phone or laptop) knowing or having reason to believe the same to be stolen computer resource or communication device, shall be punished with imprisonment of either description for a term which may extend to three years or with fine which may extend to rupees one lakh or with both.
+
+Section 66C — Punishment for identity theft:
+Whoever, fraudulently or dishonestly make use of the electronic signature, password or any other unique identification feature of any other person (such as Aadhaar, bank credentials, or social media login), shall be punished with imprisonment of either description for a term which may extend to three years and shall also be liable to fine which may extend to rupees one lakh.
+
+Section 66D — Punishment for cheating by personation by using computer resource:
+Whoever, by means of any communication device or computer resource cheats by personation (such as creating a fake social media profile, fake website, or messaging people pretending to be someone else), shall be punished with imprisonment of either description for a term which may extend to three years and shall also be liable to fine which may extend to one lakh rupees.
+
+Section 66E — Punishment for violation of privacy:
+Whoever, intentionally or knowingly captures, publishes or transmits the image of a private area of any person without his or her consent, under circumstances violating the privacy of that person, shall be punished with imprisonment which may extend to three years or with fine not exceeding two lakh rupees, or with both.
+
+Section 66F — Punishment for cyber terrorism:
+Whoever, with intent to threaten the unity, integrity, security or sovereignty of India or to strike terror in the people or any section of the people, denies access to or penetrates a computer resource or introduces a computer contaminant, commits the offence of cyber terrorism, punishable with imprisonment which may extend to imprisonment for life.
+
+Section 67 — Punishment for publishing or transmitting obscene material in electronic form:
+Whoever publishes or transmits or causes to be published or transmitted in the electronic form, any material which is lascivious or appeals to the prurient interest shall be punished on first conviction with imprisonment up to three years and fine up to five lakh rupees.
+
+Section 67A — Punishment for publishing or transmitting of material containing sexually explicit act, etc., in electronic form:
+Whoever publishes or transmits or causes to be published or transmitted in the electronic form any material which contains sexually explicit act or conduct shall be punished on first conviction with imprisonment up to five years and fine up to ten lakh rupees.
+
+Section 75 — Act to apply for offence or contravention committed outside India:
+The provisions of this Act shall apply also to any offence or contravention committed outside India by any person if the act or conduct constituting the offence or contravention involves a computer, computer system or computer network located in India.
+
+Section 78 — Power to investigate offences:
+Notwithstanding anything contained in the Code of Criminal Procedure, 1973, a police officer not below the rank of Inspector shall investigate any offence under this Act.
+
+Section 79 — Exemption from liability of intermediary in certain cases:
+An intermediary (such as a social media platform or online service) is required to observe due diligence and, upon receiving actual knowledge or notification from the appropriate Government or its agency that any information is being used to commit an unlawful act, must expeditiously remove or disable access to that material.

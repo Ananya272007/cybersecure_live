@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Rights Guide — Plain-English Indian Cyber Law Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Cyber Rights Guide</span>
+      </a>
+      <a href="tel:1930" class="helpline-pill" title="National Cyber Crime Helpline">
+        <span class="helpline-dot" aria-hidden="true"></span>
+        Emergency Fraud Helpline: <strong>1930</strong>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-badge">Free Citizen Legal Awareness</div>
+        <h1>Confused by Cyber Laws or Online Scams? Get Clear Answers in Plain English.</h1>
+        <p class="hero-subtitle">
+          We translate official Indian laws—like the Digital Personal Data Protection (DPDP) Act 2023 and the IT Act—into simple, practical steps anyone can understand.
+        </p>
+        <div class="hero-actions">
+          <button type="button" id="hero-cta" class="btn-primary">Ask a Question</button>
+          <a href="#rights" class="btn-secondary">Know Your Rights</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Embedded Live Chatbot Section -->
+    <section id="chatbot" class="chatbot-section">
+      <div class="container">
+        <div class="chat-card" role="region" aria-label="Cyber Rights Legal Assistant">
+          <div class="chat-header">
+            <div class="chat-header-left">
+              <div class="assistant-avatar" aria-hidden="true">CR</div>
+              <div>
+                <h2>Cyber Rights Guide</h2>
+                <p class="chat-status" id="server-status">
+                  <span class="status-dot status-checking"></span>
+                  Connecting to legal knowledge base...
+                </p>
+              </div>
+            </div>
+            <span class="privacy-note">Grounded in official Indian laws</span>
+          </div>
+
+          <div id="offline-banner" class="offline-banner hidden" role="alert">
+            <strong>Backend server is offline.</strong> Please start the FastAPI server (<code>uvicorn main:app --reload</code>) to ask questions.
+          </div>
+
+          <div id="chat-messages" class="chat-messages" aria-live="polite">
+            <div class="message message-bot">
+              <div class="message-bubble">
+                <p>Hi! I'm your Cyber Rights Guide. Tell me what happened in your own words—no legal terms needed.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Starter Chips -->
+          <div class="starter-section" id="starter-section">
+            <p class="starter-label">Common Situations:</p>
+            <div class="starter-chips">
+              <button type="button" class="chip" data-query="A company leaked my phone number">A company leaked my phone number</button>
+              <button type="button" class="chip" data-query="Someone stole money via a fake UPI link">Someone stole money via a fake UPI link</button>
+              <button type="button" class="chip" data-query="Someone hacked my Instagram account">Someone hacked my Instagram account</button>
+              <button type="button" class="chip" data-query="How do I ask an app to delete my data?">How do I ask an app to delete my data?</button>
+            </div>
+          </div>
+
+          <!-- Input Area -->
+          <form id="chat-form" class="chat-input-area">
+            <label for="chat-input" class="sr-only">Describe your cyber law or scam question</label>
+            <input
+              type="text"
+              id="chat-input"
+              placeholder="Describe what happened (e.g., someone shared my photo without permission)..."
+              autocomplete="off"
+              required
+            />
+            <button type="submit" id="send-btn" class="btn-send">Send</button>
+          </form>
+
+          <p class="disclaimer">
+            For public legal awareness only — not a substitute for a licensed advocate.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Know Your Rights at a Glance -->
+    <section id="rights" class="rights-section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Know Your Rights at a Glance</h2>
+          <p>Three essential protections every Indian internet user should know.</p>
+        </div>
+        <div class="rights-grid">
+          <article class="right-card">
+            <div class="card-tag tag-teal">DPDP Act 2023</div>
+            <h3>Data Privacy</h3>
+            <p>Companies need your clear consent before collecting or sharing your personal data, and they can be fined up to ₹250 crore for data leaks.</p>
+          </article>
+
+          <article class="right-card">
+            <div class="card-tag tag-teal">IT Act, 2000</div>
+            <h3>Online Scams &amp; Hacking</h3>
+            <p>Identity theft, impersonation, and hacking into your social media, email, or bank accounts are punishable criminal offenses in India.</p>
+          </article>
+
+          <article class="right-card right-card-urgent">
+            <div class="card-tag tag-amber">Golden Hour</div>
+            <h3>Emergency Action</h3>
+            <p>If money is stolen online, call <strong>1930</strong> or report at <a href="https://cybercrime.gov.in" target="_blank" rel="noopener noreferrer">cybercrime.gov.in</a> immediately to help freeze stolen funds.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>Cyber Rights Guide</strong> — Citizen Cyber Law Awareness</p>
+      <div class="footer-links">
+        <a href="tel:1930">Helpline: 1930</a>
+        <span aria-hidden="true">•</span>
+        <a href="https://cybercrime.gov.in" target="_blank" rel="noopener noreferrer">cybercrime.gov.in</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Quick-Access Button -->
+  <button type="button" id="mobile-fab" class="mobile-fab" aria-label="Jump to Chatbot">
+    Ask Cyber Guide
+  </button>
+
+  <script src="/app.js"></script>
+</body>
+</html>

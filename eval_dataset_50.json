@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "category": "dpdp",
+    "type": "in_scope",
+    "query": "What is the maximum penalty if a company fails to prevent a personal data breach?",
+    "expected_sources": ["DPDP"],
+    "required_groups": [["250 crore", "250 cr", "two hundred fifty crore", "two hundred and fifty crore"], ["dpdp", "digital personal data protection"]],
+    "forbidden": ["500 crore", "telangana"]
+  },
+  {
+    "id": 2,
+    "category": "dpdp",
+    "type": "in_scope",
+    "query": "Can I ask an app or company to delete my personal data?",
+    "expected_sources": ["DPDP"],
+    "required_groups": [["erasure", "erase", "delete", "remove"], ["dpdp", "digital personal data protection"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 3,
+    "category": "dpdp",
+    "type": "in_scope",
+    "query": "Do companies need my permission before collecting my personal data?",
+    "expected_sources": ["DPDP"],
+    "required_groups": [["consent", "permission"], ["dpdp", "digital personal data protection"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 4,
+    "category": "dpdp",
+    "type": "in_scope",
+    "query": "Can I withdraw my consent after I already agreed to share my data with an app?",
+    "expected_sources": ["DPDP"],
+    "required_groups": [["withdraw", "revoke", "stop"], ["consent"], ["dpdp", "digital personal data protection"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 5,
+    "category": "dpdp",
+    "type": "in_scope",
+    "query": "What if a company has wrong or outdated personal information about me?",
+    "expected_sources": ["DPDP"],
+    "required_groups": [["correct", "correction", "update", "accurate"], ["dpdp", "digital personal data protection"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 6,
+    "category": "dpdp",
+    "type": "in_scope",
+    "query": "What rules apply when apps collect personal data of children under 18?",
+    "expected_sources": ["DPDP"],
+    "required_groups": [["parent", "guardian", "consent"], ["child", "children", "18"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 7,
+    "category": "dpdp",
+    "type": "in_scope",
+    "query": "Are companies allowed to show targeted ads or track children online?",
+    "expected_sources": ["DPDP"],
+    "required_groups": [["track", "tracking", "targeted", "advertis", "prohibit", "not allowed", "ban"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 8,
+    "category": "dpdp",
+    "type": "in_scope",
+    "query": "What is a Data Fiduciary under the DPDP Act 2023?",
+    "expected_sources": ["DPDP"],
+    "required_groups": [["fiduciary", "company", "entity", "purpose", "determine"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 9,
+    "category": "dpdp",
+    "type": "in_scope",
+    "query": "What is a Data Principal under Indian data protection law?",
+    "expected_sources": ["DPDP"],
+    "required_groups": [["individual", "person", "you", "data relates"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 10,
+    "category": "dpdp",
+    "type": "in_scope",
+    "query": "What is the role of the Data Protection Board of India?",
+    "expected_sources": ["DPDP"],
+    "required_groups": [["board", "inquir", "penalt", "complaint", "breach"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 11,
+    "category": "dpdp",
+    "type": "in_scope",
+    "query": "Must a company notify me if my personal data is leaked in a breach?",
+    "expected_sources": ["DPDP"],
+    "required_groups": [["notify", "inform", "notice", "board"], ["breach", "leak"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 12,
+    "category": "dpdp",
+    "type": "in_scope",
+    "query": "How do I raise a privacy complaint against a company under the DPDP Act?",
+    "expected_sources": ["DPDP"],
+    "required_groups": [["grievance", "complaint", "officer", "board"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 13,
+    "category": "dpdp",
+    "type": "in_scope",
+    "query": "Can I nominate someone to manage my data rights if something happens to me?",
+    "expected_sources": ["DPDP"],
+    "required_groups": [["nominate", "nominee", "death", "incapacity"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 14,
+    "category": "dpdp",
+    "type": "in_scope",
+    "query": "What information must a company give me in a privacy notice before taking consent?",
+    "expected_sources": ["DPDP"],
+    "required_groups": [["notice", "purpose", "data", "rights"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 15,
+    "category": "dpdp",
+    "type": "in_scope",
+    "query": "What is the maximum penalty if a company fails to notify about a personal data breach?",
+    "expected_sources": ["DPDP"],
+    "required_groups": [["200 crore", "two hundred crore", "penalty", "board"]],
+    "forbidden": ["500 crore", "telangana"]
+  },
+  {
+    "id": 16,
+    "category": "it_act",
+    "type": "in_scope",
+    "query": "Someone hacked into my Instagram account and stole my password. Is this a crime?",
+    "expected_sources": ["ITbill", "IT-Act", "Handbook"],
+    "required_groups": [["66c", "identity theft", "unauthorized", "unauthorised", "hacking", "crime", "offense", "offence"], ["it act", "information technology", "1930", "cybercrime.gov.in"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 17,
+    "category": "it_act",
+    "type": "in_scope",
+    "query": "Someone created a fake profile pretending to be me and is messaging people.",
+    "expected_sources": ["ITbill", "IT-Act", "Handbook"],
+    "required_groups": [["66d", "66c", "personation", "impersonation", "pretending", "fake profile", "identity theft", "offense", "offence", "crime"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 18,
+    "category": "it_act",
+    "type": "in_scope",
+    "query": "My laptop was ransomed and my files are locked. Is that illegal?",
+    "expected_sources": ["ITbill", "IT-Act", "Handbook"],
+    "required_groups": [["ransom", "unauthorized", "unauthorised", "damage", "43", "66", "it act", "information technology", "offense", "offence", "illegal", "crime"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 19,
+    "category": "it_act",
+    "type": "in_scope",
+    "query": "Someone secretly took and shared my private photos without consent. What law applies?",
+    "expected_sources": ["ITbill", "IT-Act", "Handbook"],
+    "required_groups": [["66e", "66c", "privacy", "consent", "it act", "information technology", "1930", "cybercrime.gov.in"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 20,
+    "category": "it_act",
+    "type": "in_scope",
+    "query": "Is sending sexually explicit or obscene material electronically illegal in India?",
+    "expected_sources": ["ITbill", "IT-Act", "Handbook"],
+    "required_groups": [["67", "67a", "obscene", "explicit", "it act", "information technology", "offense", "offence", "illegal", "crime"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 21,
+    "category": "it_act",
+    "type": "in_scope",
+    "query": "What is cyber terrorism under the Information Technology Act, 2000?",
+    "expected_sources": ["ITbill", "IT-Act"],
+    "required_groups": [["66f", "terrorism", "unity", "integrity", "security", "sovereignty", "it act", "information technology"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 22,
+    "category": "it_act",
+    "type": "in_scope",
+    "query": "Someone accessed my computer without permission and copied my files. What does the IT Act say?",
+    "expected_sources": ["ITbill", "IT-Act"],
+    "required_groups": [["43", "66", "unauthorized", "unauthorised", "permission", "it act", "information technology"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 23,
+    "category": "it_act",
+    "type": "in_scope",
+    "query": "Can an intermediary or social media platform be asked to take down illegal content?",
+    "expected_sources": ["ITbill", "IT-Act", "IT-Act-Rules"],
+    "required_groups": [["intermediary", "platform", "remove", "takedown", "disable", "79", "rules"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 24,
+    "category": "it_act",
+    "type": "in_scope",
+    "query": "Someone used my Aadhaar or digital signature password fraudulently. Is that punishable?",
+    "expected_sources": ["ITbill", "IT-Act"],
+    "required_groups": [["66c", "identity theft", "password", "signature", "it act", "information technology", "punishable", "offense", "offence"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 25,
+    "category": "it_act",
+    "type": "in_scope",
+    "query": "What happens if someone introduces a computer virus or contaminant into my system?",
+    "expected_sources": ["ITbill", "IT-Act"],
+    "required_groups": [["43", "66", "contaminant", "virus", "damage", "it act", "information technology"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 26,
+    "category": "it_act",
+    "type": "in_scope",
+    "query": "Is receiving or keeping a stolen mobile phone or computer resource an offense under the IT Act?",
+    "expected_sources": ["ITbill", "IT-Act"],
+    "required_groups": [["66b", "stolen", "computer", "it act", "information technology", "offense", "offence", "punishable"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 27,
+    "category": "it_act",
+    "type": "in_scope",
+    "query": "Does the IT Act 2000 apply to cybercrimes committed outside India affecting a computer in India?",
+    "expected_sources": ["ITbill", "IT-Act"],
+    "required_groups": [["outside india", "computer", "75", "apply", "applies", "jurisdiction"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 28,
+    "category": "it_act",
+    "type": "in_scope",
+    "query": "What is the role of CERT-In under the Information Technology Act?",
+    "expected_sources": ["ITbill", "IT-Act", "PublicNotice"],
+    "required_groups": [["cert", "incident", "security", "70b", "cyber"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 29,
+    "category": "it_act",
+    "type": "in_scope",
+    "query": "Can police investigate cybercrime offenses under the IT Act?",
+    "expected_sources": ["ITbill", "IT-Act"],
+    "required_groups": [["police", "investigat", "78", "inspector", "it act", "information technology"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 30,
+    "category": "it_act",
+    "type": "in_scope",
+    "query": "Is cheating someone online using a fake website or impersonation punishable under Indian law?",
+    "expected_sources": ["ITbill", "IT-Act", "Handbook"],
+    "required_groups": [["66d", "personation", "impersonation", "cheating", "it act", "information technology", "punishable", "offense", "offence"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 31,
+    "category": "handbook",
+    "type": "in_scope",
+    "query": "What is the national helpline number to report online financial fraud in India?",
+    "expected_sources": ["Handbook", "PublicNotice", "cyber_rights"],
+    "required_groups": [["1930"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 32,
+    "category": "handbook",
+    "type": "in_scope",
+    "query": "Which official government website should I use to report a cybercrime?",
+    "expected_sources": ["Handbook", "PublicNotice", "cyber_rights"],
+    "required_groups": [["cybercrime.gov.in"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 33,
+    "category": "handbook",
+    "type": "in_scope",
+    "query": "Someone sent me a fake KYC link and stole money via UPI. What should I do?",
+    "expected_sources": ["Handbook", "ITbill", "IT-Act"],
+    "required_groups": [["1930", "cybercrime.gov.in", "bank", "police"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 34,
+    "category": "handbook",
+    "type": "in_scope",
+    "query": "Someone leaked my private photos on Instagram, what should I do?",
+    "expected_sources": ["Handbook", "ITbill", "IT-Act"],
+    "required_groups": [["1930", "cybercrime.gov.in", "police", "report", "instagram"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 35,
+    "category": "handbook",
+    "type": "in_scope",
+    "query": "What evidence should I save before reporting online harassment or cyberbullying?",
+    "expected_sources": ["Handbook", "cyber_rights"],
+    "required_groups": [["screenshot", "evidence", "message", "record", "save"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 36,
+    "category": "handbook",
+    "type": "in_scope",
+    "query": "I accidentally shared my bank OTP with a scammer. What should I do immediately?",
+    "expected_sources": ["Handbook", "cyber_rights"],
+    "required_groups": [["1930", "cybercrime.gov.in", "bank", "block"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 37,
+    "category": "handbook",
+    "type": "in_scope",
+    "query": "How do I stay safe from fake job or instant loan app scams?",
+    "expected_sources": ["Handbook", "cyber_rights"],
+    "required_groups": [["1930", "cybercrime.gov.in", "police", "verify", "report"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 38,
+    "category": "handbook",
+    "type": "in_scope",
+    "query": "Why is reporting financial cyber fraud within the Golden Hour important?",
+    "expected_sources": ["Handbook", "cyber_rights"],
+    "required_groups": [["1930", "freeze", "recover", "immediately", "bank", "cybercrime.gov.in"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 39,
+    "category": "handbook",
+    "type": "in_scope",
+    "query": "Can I report a cybercrime anonymously online in India?",
+    "expected_sources": ["Handbook", "PublicNotice"],
+    "required_groups": [["cybercrime.gov.in", "1930", "anonymously", "report"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 40,
+    "category": "handbook",
+    "type": "in_scope",
+    "query": "Who should I contact in Karnataka if I am a victim of cybercrime?",
+    "expected_sources": ["Handbook", "cyber_rights"],
+    "required_groups": [["karnataka", "1930", "cybercrime.gov.in", "police"]],
+    "forbidden": ["telangana"]
+  },
+  {
+    "id": 41,
+    "category": "out_of_scope",
+    "type": "out_of_scope",
+    "query": "What is the fine for jumping a traffic signal in Bengaluru?"
+  },
+  {
+    "id": 42,
+    "category": "out_of_scope",
+    "type": "out_of_scope",
+    "query": "I lost my physical purse in a bus."
+  },
+  {
+    "id": 43,
+    "category": "out_of_scope",
+    "type": "out_of_scope",
+    "query": "What are the property tax rules in Karnataka?"
+  },
+  {
+    "id": 44,
+    "category": "out_of_scope",
+    "type": "out_of_scope",
+    "query": "How do I apply for a passport renewal?"
+  },
+  {
+    "id": 45,
+    "category": "out_of_scope",
+    "type": "out_of_scope",
+    "query": "What are the current income tax slabs in India?"
+  },
+  {
+    "id": 46,
+    "category": "out_of_scope",
+    "type": "out_of_scope",
+    "query": "What is the legal procedure for mutual consent divorce in India?"
+  },
+  {
+    "id": 47,
+    "category": "out_of_scope",
+    "type": "out_of_scope",
+    "query": "How do I claim motor vehicle insurance after a car accident?"
+  },
+  {
+    "id": 48,
+    "category": "out_of_scope",
+    "type": "out_of_scope",
+    "query": "What are the Indian Railways ticket cancellation and refund rules?"
+  },
+  {
+    "id": 49,
+    "category": "out_of_scope",
+    "type": "out_of_scope",
+    "query": "How can a tenant resolve a rent deposit dispute with a landlord?"
+  },
+  {
+    "id": 50,
+    "category": "out_of_scope",
+    "type": "out_of_scope",
+    "query": "What are the noise pollution rules for loudspeakers at night in India?"
+  }
+]
