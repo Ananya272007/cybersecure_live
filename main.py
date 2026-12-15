@@ -8,6 +8,7 @@ import numpy as np
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 from google import genai
 from pydantic import BaseModel, Field
 
@@ -152,3 +153,8 @@ def chat_endpoint(payload: ChatRequest) -> ChatResponse:
         return ChatResponse(**result)
     except Exception as exc:
         raise HTTPException(status_code=500, detail=str(exc))
+
+
+_dist_dir = Path(__file__).resolve().parent / "website" / "dist"
+if _dist_dir.is_dir():
+    app.mount("/", StaticFiles(directory=str(_dist_dir), html=True), name="website")
