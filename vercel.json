@@ -1,8 +1,12 @@
 {
   "buildCommand": "cd website && npm install && npm run build",
   "outputDirectory": "website/dist",
+  "functions": {
+    "api/index.py": {
+      "includeFiles": "laws_index.json"
+    }
+  },
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api/index.py" },
     { "source": "/((?!api/|assets/|.*\\..*).*)", "destination": "/index.html" }
   ]
 }
